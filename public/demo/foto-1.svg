@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B192C"/>
+      <stop offset="100%" stop-color="#173356"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0B192C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#sky1)"/>
+  <rect width="800" height="800" fill="url(#glow1)"/>
+  <circle cx="150" cy="120" r="3" fill="#FDF8F0" opacity="0.8"/>
+  <circle cx="640" cy="140" r="2.5" fill="#FDF8F0" opacity="0.7"/>
+  <circle cx="240" cy="210" r="2" fill="#D4AF37" opacity="0.8"/>
+  <circle cx="580" cy="240" r="3" fill="#D4AF37" opacity="0.7"/>
+  <circle cx="110" cy="360" r="2" fill="#FDF8F0" opacity="0.6"/>
+  <circle cx="700" cy="320" r="2.5" fill="#FDF8F0" opacity="0.7"/>
+  <!-- Suelo nevado -->
+  <path d="M0 640 Q220 590 430 630 T800 615 L800 800 L0 800 Z" fill="#FDF8F0" opacity="0.92"/>
+  <!-- Arbol navideño estilizado -->
+  <rect x="372" y="560" width="56" height="85" rx="6" fill="#5C3A21"/>
+  <polygon points="400,150 250,340 550,340" fill="#13422E"/>
+  <polygon points="400,245 215,455 585,455" fill="#174D35"/>
+  <polygon points="400,345 180,575 620,575" fill="#1A593D"/>
+  <!-- Estrella -->
+  <polygon points="400,98 414,132 450,134 422,156 431,192 400,171 369,192 378,156 350,134 386,132" fill="#D4AF37"/>
+  <!-- Esferas -->
+  <circle cx="350" cy="310" r="14" fill="#B91C1C"/>
+  <circle cx="445" cy="290" r="12" fill="#D4AF37"/>
+  <circle cx="315" cy="420" r="16" fill="#D4AF37"/>
+  <circle cx="470" cy="415" r="15" fill="#B91C1C"/>
+  <circle cx="385" cy="385" r="12" fill="#FDF8F0"/>
+  <circle cx="285" cy="525" r="16" fill="#B91C1C"/>
+  <circle cx="400" cy="500" r="17" fill="#D4AF37"/>
+  <circle cx="515" cy="530" r="15" fill="#B91C1C"/>
+  <!-- Regalos -->
+  <rect x="260" y="615" width="76" height="62" rx="6" fill="#B91C1C"/>
+  <rect x="292" y="615" width="12" height="62" fill="#D4AF37"/>
+  <rect x="260" y="640" width="76" height="10" fill="#D4AF37"/>
+  <rect x="465" y="625" width="84" height="54" rx="6" fill="#173356"/>
+  <rect x="501" y="625" width="12" height="54" fill="#D4AF37"/>
+  <rect x="465" y="647" width="84" height="10" fill="#D4AF37"/>
+</svg>

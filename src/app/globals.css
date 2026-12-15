@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-serif), ui-serif, Georgia, serif;
+  --font-handwriting: var(--font-handwriting), cursive;
+}
+
+:root {
+  --midnight: #0b192c;
+  --parchment: #fdf8f0;
+  --charcoal: #1e2421;
+  --crimson: #b91c1c;
+  --gold: #d4af37;
+}
+
+html,
+body {
+  background-color: #0b192c;
+  color: #fdf8f0;
+  overflow-x: hidden;
+}
+
+.bg-midnight-glow {
+  background-color: #0b192c;
+  background-image:
+    radial-gradient(circle at 50% 15%, rgba(212, 175, 55, 0.14) 0%, transparent 48%),
+    radial-gradient(circle at 15% 85%, rgba(29, 78, 137, 0.25) 0%, transparent 50%),
+    radial-gradient(circle at 85% 75%, rgba(185, 28, 28, 0.12) 0%, transparent 45%);
+}
+
+.parchment-paper {
+  background-color: #fdf8f0;
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(212, 175, 55, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 85% 85%, rgba(212, 175, 55, 0.07) 0%, transparent 45%);
+}
+
+@keyframes bulbGlow {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+.christmas-bulb {
+  animation: bulbGlow 2.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .christmas-bulb {
+    animation: none;
+  }
+}
